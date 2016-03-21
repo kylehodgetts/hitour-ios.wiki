@@ -1,11 +1,11 @@
 **General**
-* Home
+* [Home](https://github.com/KyleHodgetts/project-run-ios/wiki)
 * Team Organisation
 * Architecture Diagram
 
 **Architecture**
 * Class Diagram
-* Core Data
+* [Core Data](https://github.com/KyleHodgetts/project-run-ios/wiki/Core-Data)
 * Libraries
 * Testing
 

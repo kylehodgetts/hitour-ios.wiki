@@ -1,18 +1,25 @@
 # Team Stranders
 
-Project Leader- Kyle Hodgetts
-Client Liason - Ana Jalba
+![Team Organisation](http://i.imgur.com/2hJVRUy.png)
+
+**Project Leader** - Kyle Hodgetts
+
+**Client Liason** - Ana Jalba
 
 ### Web Team
-Kyle Hodgetts - Lead Web Developer
+Kyle Hodgetts - **Lead Web Developer**
+
 Tahmidul Islam
+
 Phileas Hoquard
+
 Ana Jalba
 
 ###Mobile Team
-Dominik Kulon - Lead Mobile Developer
-Charlie Baker
-Adam Chlupacek
-Benjamin Temple
+Dominik Kulon - **Lead Mobile Developer**
 
-![Team Organisation](http://i.imgur.com/2hJVRUy.png)
+Charlie Baker
+
+Adam Chlupacek
+
+Benjamin Temple

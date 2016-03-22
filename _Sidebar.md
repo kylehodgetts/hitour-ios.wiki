@@ -6,7 +6,6 @@
 **Architecture**
 * Class Diagram
 * [Core Data](https://github.com/KyleHodgetts/project-run-ios/wiki/Core-Data)
-* Libraries
 * Testing
 
 **Design Solutions**

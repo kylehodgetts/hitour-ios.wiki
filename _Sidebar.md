@@ -1,6 +1,6 @@
 **General**
 * [Home](https://github.com/KyleHodgetts/project-run-ios/wiki)
-* Team Organisation
+* [Team Organisation](https://github.com/KyleHodgetts/project-run-ios/wiki/Team-Organisation)
 * [Architecture Diagram](https://github.com/KyleHodgetts/project-run-ios/wiki/Architecture-Diagram)
 
 **Architecture**

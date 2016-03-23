@@ -5,7 +5,7 @@
 The diagram is split into 3 parts, where each part represents one of application modules: blue, green, and orange.
 
 ### Blue section
-This part of the diagram represents the models of the application together with their deserialization from json
+This part of the diagram represents the models of the application together with their deserialization from json.
 
 ### Green section
 Here we can see all of the backend logic, such as updating of the local database from server api.

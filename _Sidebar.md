@@ -4,7 +4,7 @@
 * [Architecture Diagram](https://github.com/KyleHodgetts/project-run-ios/wiki/Architecture-Diagram)
 
 **Architecture**
-* Class Diagram
+* [Class Diagram](https://github.com/KyleHodgetts/hitour-ios/wiki/Class-Diagram)
 * [Core Data](https://github.com/KyleHodgetts/project-run-ios/wiki/Core-Data)
 
 **Design Solutions**

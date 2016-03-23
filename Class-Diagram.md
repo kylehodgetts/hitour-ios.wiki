@@ -1,5 +1,5 @@
 # Class Diagram
-![iOS class diagram](http://i.imgur.com/JFAzEYA.jpg)
+![iOS class diagram](http://i.imgur.com/nnigwWz.jpg)
 
 ## Legend
 The diagram is split into 3 parts, where each part represents one of application modules: blue, green, and orange.

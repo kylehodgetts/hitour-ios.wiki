@@ -1,9 +1,9 @@
 **General**
 * [Home](https://github.com/KyleHodgetts/project-run-ios/wiki)
 * [Team Organisation](https://github.com/KyleHodgetts/project-run-ios/wiki/Team-Organisation)
-* [Architecture Diagram](https://github.com/KyleHodgetts/project-run-ios/wiki/Architecture-Diagram)
 
 **Architecture**
+* [Architecture Diagram](https://github.com/KyleHodgetts/project-run-ios/wiki/Architecture-Diagram)
 * [Class Diagram](https://github.com/KyleHodgetts/hitour-ios/wiki/Class-Diagram)
 * [Core Data](https://github.com/KyleHodgetts/project-run-ios/wiki/Core-Data)
 

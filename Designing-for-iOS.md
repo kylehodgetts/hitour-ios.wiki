@@ -6,3 +6,17 @@ After developing substantial part of the hiTour Android app our team was challen
 ### Clarity and depth
 
 The hiTour iOS app provides clarity with its simple User Interface. All content is accessible from an intuitive tab bar controller. The depth is achieved by the use of dialogs with a dimmed background to focus users attention and keep the content translucently visible.
+
+![iOS feed](http://i.imgur.com/OZ49A1f.png)
+
+![iOS scanner tablet](http://i.imgur.com/iCpCBsU.png)
+
+### Collection View
+
+The iOS User Interface components allowed us to compose a clear collection of tours that a user has access to.
+
+![tours collection](http://i.imgur.com/O7i3WHd.png)
+
+### Page View Controller
+
+A user can switch between detail views (points) with a swiping gesture without a need to navigate to a previous view.

@@ -21,4 +21,4 @@ The iOS User Interface components allowed us to compose a clear collection of to
 
 A user can switch between detail views (points) with a swiping gesture without a need to navigate to a previous view.
 
-![page view](http://i.imgur.com/dY5tNwE.jpg)
+![page view](http://i.imgur.com/FJIt8Ef.jpg)

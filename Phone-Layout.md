@@ -8,7 +8,7 @@
 
 ### Feed View
 
-Feed View is the initial view composed of collection cell views that navigate to more detailed information. Each cell shows the title and image of a point. The point will stay locked until it has been successfully scanned.
+Feed View is the initial view composed of collection cells that navigate to more detailed information. Each cell shows the title and image of a point. The point will stay locked until it has been successfully scanned.
 
 ![iOS feed](http://i.imgur.com/OZ49A1f.png)
 

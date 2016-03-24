@@ -8,7 +8,7 @@
 * [Core Data](https://github.com/KyleHodgetts/project-run-ios/wiki/Core-Data)
 
 **Design Solutions**
-* Designing for iOS
+* [Designing for iOS](https://github.com/KyleHodgetts/hitour-ios/wiki/Designing-for-iOS)
 * Phone Layout
 * Tablet Layout
 

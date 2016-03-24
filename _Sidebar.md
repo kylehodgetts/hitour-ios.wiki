@@ -9,7 +9,7 @@
 
 **Design Solutions**
 * [Designing for iOS](https://github.com/KyleHodgetts/hitour-ios/wiki/Designing-for-iOS)
-* Phone Layout
+* [Phone Layout](https://github.com/KyleHodgetts/hitour-ios/wiki/Phone-Layout)
 * [Tablet Layout](https://github.com/KyleHodgetts/hitour-ios/wiki/Tablet-Layout)
 
 **hiTour Repositories**

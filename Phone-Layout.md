@@ -24,3 +24,5 @@ Scanner View allows users to scan a QR-code or manually input a passphrase. This
 ### Quiz View
 
 Quiz becomes unlocked when all points have been discovered. The user can select their answers to the questions, give a star rating and leave any comments they wish to leave as feedback about the tour. After clicking the Submit Answers button, the quiz answers will be submitted to Content Management System and the user is shown their questions marked, telling them the correct answers if any question was wrong.
+
+![Quiz](https://media.giphy.com/media/kww2CkZNgvpqE/giphy.gif)

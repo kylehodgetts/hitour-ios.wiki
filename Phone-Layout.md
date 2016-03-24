@@ -16,10 +16,13 @@ Feed View is the initial view composed of collection cell views that navigate to
 
 The details view displays the title, description and image of the point followed by all the content data associated with the point. Each piece of content data has a title, description and either a video, image or just text. The content data items are presented in the order specified on the content management system. Users can easily scroll down to view more content data items.
 
+![details view ios](http://i.imgur.com/y21DcVL.png)
+
 ### Scanner View
 
 Scanner View allows users to scan a QR-code or manually input a passphrase. This will unlock the point and display the feed page containing the content for the scanned point.
 
+![scanner iOS](http://i.imgur.com/iD5u31n.jpg)
 
 ### Quiz View
 

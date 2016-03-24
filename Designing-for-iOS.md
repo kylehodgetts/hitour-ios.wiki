@@ -19,6 +19,6 @@ The iOS User Interface components allowed us to compose a clear collection of to
 
 ### Page View Controller
 
-A user can switch between detail views (points) with a swiping gesture without a need to navigate to a previous view.
+A user can switch between detail views (points) with a swiping gesture without a need to navigate to the feed view.
 
 ![page view](http://i.imgur.com/FJIt8Ef.jpg)

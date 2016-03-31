@@ -2,7 +2,7 @@
 
 ### AppStore
 
-The app can be downloaded from AppStore.
+The app can be downloaded from the App Store.
 
 <a href="https://geo.itunes.apple.com/us/app/hitour/id1097234551?mt=8"><img alt="Download on the AppStore" src="http://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg" width="165" height="40" /></a>
 
